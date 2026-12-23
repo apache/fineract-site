@@ -52,7 +52,9 @@ Serve the website, open `http://localhost:1313`, and inspect:
 
 ## Issue tracker
 
-Use GitHub Issues.
+Use [GitHub Issues](https://github.com/apache/fineract-site/issues) to report website issues (enabled as of July 20, 2026).
+
+Older website issues are tracked in [Apache Jira](https://issues.apache.org/jira/issues/?jql=project%20%3D%20FINERACT%20AND%20component%20%3D%20website).
 
 ## Pull Requests
 
